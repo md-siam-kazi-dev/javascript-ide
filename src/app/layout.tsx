@@ -28,6 +28,9 @@ export const metadata: Metadata = {
     "JSLab",
     "JS Lab",
     "jslab",
+    "js lab console",
+    "jslab console",
+    "js lab console",
     "javascript online editor",
     "online javascript compiler",
     "javascript playground",
@@ -68,7 +71,7 @@ const jsonLd = {
   alternateName: "JS Lab",
   applicationCategory: "DeveloperApplication",
   operatingSystem: "Any",
-  url: "https://jslab.app",
+  url: "https://jslab-console.vercel.app",
   description:
     "JSLab is a free online JavaScript editor and runner. Write JavaScript code in your browser and see console output instantly.",
   offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
